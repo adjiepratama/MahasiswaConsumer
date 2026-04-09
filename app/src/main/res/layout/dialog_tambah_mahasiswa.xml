@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <EditText android:id="@+id/etNama" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Nama Lengkap" android:layout_marginBottom="8dp"/>
+    <EditText android:id="@+id/etNim" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="NIM" android:inputType="number" android:layout_marginBottom="8dp"/>
+    <EditText android:id="@+id/etProdi" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Program Studi (misal: Teknik Informatika)" android:layout_marginBottom="8dp"/>
+    <EditText android:id="@+id/etSemester" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Semester (Angka)" android:inputType="number" android:layout_marginBottom="8dp"/>
+    <EditText android:id="@+id/etIpk" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="IPK (misal: 3.8)" android:inputType="numberDecimal" android:layout_marginBottom="8dp"/>
+
+</LinearLayout>
